@@ -1,14 +1,8 @@
 [
   {
-    "version": "3.0.4",
-    "file": "Identity-Badge-v3.0.4-full.bin",
-    "sha256": "2c0a41b8854b42eff4b4b0ca1c458ec5d804388a692391f629b3db584b3745d3",
-    "md5": "8f4be434f5b30e2bcb03b27ca281cef0"
-  },
-  {
-    "version": "3.0.3",
-    "file": "Identity-Badge-v3.0.3-full.bin",
-    "sha256": "5b959c037e5e67c102583473a39883845098a38aa67be6263f8800018dcaa99c",
-    "md5": "9a5d1e0cf0c2a64bbd1397d105b291bf"
+    "version": "1.01",
+    "file": "Identity-Badge-v1.01-full.bin",
+    "sha256": "2fc82f7600a71693f0ccf55a2a22393045e698afaec326c4cda999c5fef99f8c",
+    "md5": "ac3ca943f014fd6bf47e5eb1ccdb6040"
   }
 ]
